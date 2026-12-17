@@ -8,7 +8,7 @@ Um fotógrafo possui muitos agendamentos, álbuns e cupons; um cliente possui mu
 
 ![Modelo Entidade-Relacionamento](mer.png)
 
-> *Nota: Para que a imagem seja exibida no GitHub, extraia a **Figura 1 – Modelo Entidade-Relacionamento** do arquivo `.docx` e salve-a como `mer.png` dentro da pasta `docs/`.*
+
 
 ---
 
